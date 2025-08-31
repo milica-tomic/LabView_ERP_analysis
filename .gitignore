@@ -1,0 +1,14 @@
+# LabVIEW compiled files and cache
+*.aliases
+*.lvlps
+*.lvbitx
+*.lvlog
+*.lvd
+*.lvlibp
+*.rtexe
+*.dll
+*.exe
+
+# Compiled object cache
+*/builds/
+*/dist/
